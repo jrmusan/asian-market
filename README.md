@@ -1,6 +1,6 @@
 # Seoul Fresh Market
 
-A one-page menu for Kyung Sung - Seoul Fresh Market, 690 N Wickham Rd, Melbourne, FL 32935, (321) 205-9599. It shows the counter's food and drinks and sends people to DoorDash to order. There is no cart, no checkout, no accounts, and no server.
+A one-page menu for Kyung Sung - Seoul Fresh Market, 690 N Wickham Rd, Melbourne, FL 32935, (321) 205-9599. Hours are Monday 9:30 AM–6 PM, Tuesday through Saturday 9:30 AM–7:30 PM, and Sunday 10 AM–6 PM. It shows the counter's food and drinks and sends people to DoorDash to order. There is no cart, no checkout, no accounts, and no server.
 
 The names, prices, and notes match the market's menu board. That board is the hero image.
 
