@@ -53,114 +53,47 @@
           <p class="lede">Orders are placed on DoorDash.</p>
           <button type="button" class="order" onclick="orderOnDoorDash(event)">Order on DoorDash</button>
         </header>
-        <figure class="hero">
+      </section>
+
+      <section class="menu" id="menu" aria-labelledby="menu-title">
+        <h2 id="menu-title" class="sr-only">Menu</h2>
+        <div class="board">
           <img
             src="images/menu-board.jpg"
             width="2000"
             height="1494"
-            alt="Seoul Fresh Market menu board. Gold lettering on a dark background reads Food and Drinks and lists coffee, Yuja-Cha, spring rolls, bulgogi and rice, spicy beef ramen, cold noodles, japchae, and kimbap."
+            alt="Seoul Fresh Market food and drinks menu board."
             fetchpriority="high"
             decoding="async">
-        </figure>
-      </section>
-
-      <section class="menu" id="menu" aria-labelledby="menu-title">
-        <div class="board">
-          <h2 id="menu-title">Menu</h2>
-          <ul class="items">
-            <li class="item">
-              <div class="item-main">
-                <h3>Driphaus Vietnamese Coffee</h3>
-                <p class="price">$5.99</p>
-              </div>
-              <button type="button" class="order" onclick="orderOnDoorDash(event)">
-                Order on DoorDash
-                <span class="sr-only">, Driphaus Vietnamese Coffee</span>
-              </button>
-            </li>
-            <li class="item">
-              <div class="item-main">
-                <h3>Yuja-Cha Ice</h3>
-                <p class="price">$4.99</p>
-              </div>
-              <button type="button" class="order" onclick="orderOnDoorDash(event)">
-                Order on DoorDash
-                <span class="sr-only">, Yuja-Cha Ice</span>
-              </button>
-            </li>
-            <li class="item">
-              <div class="item-main">
-                <h3>Vietnamese Spring Rolls</h3>
-                <p class="price">3 for $7.50</p>
-              </div>
-              <button type="button" class="order" onclick="orderOnDoorDash(event)">
-                Order on DoorDash
-                <span class="sr-only">, Vietnamese Spring Rolls</span>
-              </button>
-            </li>
-            <li class="item">
-              <div class="item-main">
-                <h3>Bulgogi &amp; Rice</h3>
-                <p class="price">$16.99</p>
-              </div>
-              <p class="note">Includes 2 sides</p>
-              <button type="button" class="order" onclick="orderOnDoorDash(event)">
-                Order on DoorDash
-                <span class="sr-only">, Bulgogi and Rice</span>
-              </button>
-            </li>
-            <li class="item">
-              <div class="item-main">
-                <h3>Seoul Spicy Beef Ramen</h3>
-                <p class="price">$14.99</p>
-              </div>
-              <button type="button" class="order" onclick="orderOnDoorDash(event)">
-                Order on DoorDash
-                <span class="sr-only">, Seoul Spicy Beef Ramen</span>
-              </button>
-            </li>
-            <li class="item">
-              <div class="item-main">
-                <h3>Naengmyeon – Cold Noodles</h3>
-                <p class="price">$9.99</p>
-              </div>
-              <button type="button" class="order" onclick="orderOnDoorDash(event)">
-                Order on DoorDash
-                <span class="sr-only">, Naengmyeon, Cold Noodles</span>
-              </button>
-            </li>
-            <li class="item">
-              <div class="item-main">
-                <h3>Japchae Vegetables</h3>
-                <p class="price">$8.99</p>
-              </div>
-              <p class="note">Add Bulgogi Beef +$5.50</p>
-              <button type="button" class="order" onclick="orderOnDoorDash(event)">
-                Order on DoorDash
-                <span class="sr-only">, Japchae Vegetables</span>
-              </button>
-            </li>
-            <li class="item">
-              <div class="item-main">
-                <h3>Kimbap</h3>
-                <p class="price">$6.50</p>
-              </div>
-              <button type="button" class="order" onclick="orderOnDoorDash(event)">
-                Order on DoorDash
-                <span class="sr-only">, Kimbap</span>
-              </button>
-            </li>
-            <li class="item">
-              <div class="item-main">
-                <h3>Kimbap Bulgogi</h3>
-                <p class="price">$8.50</p>
-              </div>
-              <button type="button" class="order" onclick="orderOnDoorDash(event)">
-                Order on DoorDash
-                <span class="sr-only">, Kimbap Bulgogi</span>
-              </button>
-            </li>
-          </ul>
+          <div class="dishes">
+            <button type="button" class="dish d1" onclick="orderOnDoorDash(event)">
+              <span class="sr-only">Driphaus Vietnamese Coffee, $5.99. Order on DoorDash.</span>
+            </button>
+            <button type="button" class="dish d2" onclick="orderOnDoorDash(event)">
+              <span class="sr-only">Yuja-Cha Ice, $4.99. Order on DoorDash.</span>
+            </button>
+            <button type="button" class="dish d3" onclick="orderOnDoorDash(event)">
+              <span class="sr-only">Vietnamese Spring Rolls, 3 for $7.50. Order on DoorDash.</span>
+            </button>
+            <button type="button" class="dish d4" onclick="orderOnDoorDash(event)">
+              <span class="sr-only">Bulgogi &amp; Rice, $16.99, includes 2 sides. Order on DoorDash.</span>
+            </button>
+            <button type="button" class="dish d5" onclick="orderOnDoorDash(event)">
+              <span class="sr-only">Seoul Spicy Beef Ramen, $14.99. Order on DoorDash.</span>
+            </button>
+            <button type="button" class="dish d6" onclick="orderOnDoorDash(event)">
+              <span class="sr-only">Naengmyeon – Cold Noodles, $9.99. Order on DoorDash.</span>
+            </button>
+            <button type="button" class="dish d7" onclick="orderOnDoorDash(event)">
+              <span class="sr-only">Japchae Vegetables, $8.99, add Bulgogi Beef +$5.50. Order on DoorDash.</span>
+            </button>
+            <button type="button" class="dish d8" onclick="orderOnDoorDash(event)">
+              <span class="sr-only">Kimbap, $6.50. Order on DoorDash.</span>
+            </button>
+            <button type="button" class="dish d9" onclick="orderOnDoorDash(event)">
+              <span class="sr-only">Kimbap Bulgogi, $8.50. Order on DoorDash.</span>
+            </button>
+          </div>
         </div>
       </section>
 

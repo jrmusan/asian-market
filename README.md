@@ -1,12 +1,10 @@
 # Seoul Fresh Market
 
-A one-page menu for Kyung Sung - Seoul Fresh Market, 690 N Wickham Rd, Melbourne, FL 32935, (321) 205-9599. Hours are Monday 9:30 AM–6 PM, Tuesday through Saturday 9:30 AM–7:30 PM, and Sunday 10 AM–6 PM. It shows the counter's food and drinks and sends people to DoorDash to order. There is no cart, no checkout, no accounts, and no server.
-
-The names, prices, and notes match the market's menu board. That board is the hero image.
+A one-page menu for Kyung Sung - Seoul Fresh Market, 690 N Wickham Rd, Melbourne, FL 32935, (321) 205-9599. Hours are Monday 9:30 AM–6 PM, Tuesday through Saturday 9:30 AM–7:30 PM, and Sunday 10 AM–6 PM. The menu is the picture of the counter's menu board. Each dish on that picture orders on DoorDash. There is no cart, no checkout, no accounts, and no server.
 
 ## DoorDash
 
-Every **Order on DoorDash** button calls `orderOnDoorDash()` in `script.js`. That function opens one store URL in a new tab.
+The header **Order on DoorDash** button and each of the nine dishes on the menu board call `orderOnDoorDash()` in `script.js`. That function opens one store URL in a new tab. There are no per-item DoorDash links.
 
 The URL is a single constant at the top of `script.js`:
 
@@ -14,7 +12,7 @@ The URL is a single constant at the top of `script.js`:
 const DOORDASH_STORE_URL = "";
 ```
 
-The real DoorDash store URL drops into that one constant later. Until then, leave it as an empty string or `"#"`. The buttons stay on the page, and a click does not navigate anywhere.
+The real DoorDash store URL drops into that one constant later. Until then, leave it as an empty string or `"#"`. The controls stay on the page, and a click does not navigate anywhere.
 
 ## Deploy on Vercel
 
