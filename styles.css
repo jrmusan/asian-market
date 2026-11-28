@@ -195,8 +195,41 @@ h1 span {
   filter: drop-shadow(0 0 6px rgba(255, 170, 60, 0.75));
 }
 
+.business-name {
+  margin: 0.9rem 0 0;
+  color: var(--cream);
+  font-family: var(--menu);
+  font-size: 1.35rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.visit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  margin: 0.4rem 0 0;
+  font-style: normal;
+  color: var(--cream-dim);
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.visit a {
+  color: inherit;
+  text-decoration-color: transparent;
+  text-underline-offset: 0.18em;
+}
+
+.visit a:hover,
+.visit a:focus-visible {
+  color: var(--gold-hot);
+  text-decoration-color: currentColor;
+}
+
 .lede {
-  margin: 1rem auto 1.05rem;
+  margin: 0.95rem auto 1.05rem;
   max-width: 26rem;
   color: var(--cream-dim);
   font-size: 1.05rem;
