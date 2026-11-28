@@ -1,10 +1,10 @@
 # Seoul Fresh Market
 
-A one-page menu for Kyung Sung - Seoul Fresh Market, 690 N Wickham Rd, Melbourne, FL 32935, (321) 205-9599. Hours are Monday 9:30 AM–6 PM, Tuesday through Saturday 9:30 AM–7:30 PM, and Sunday 10 AM–6 PM. The menu is the picture of the counter's menu board. Each dish on that picture orders on DoorDash. There is no cart, no checkout, no accounts, and no server.
+A one-page menu for Kyung Sung - Seoul Fresh Market, 690 N Wickham Rd, Melbourne, FL 32935, (321) 205-9599. Hours are Monday 9:30 AM–6 PM, Tuesday through Saturday 9:30 AM–7:30 PM, and Sunday 10 AM–6 PM. The menu board picture sits above a card for each dish. Every card starts at a quantity of 1, with plus and minus buttons and an Add to cart button. There is no checkout, no accounts, and no server. The DoorDash link is separate from the cart.
 
 ## DoorDash
 
-The header **Order on DoorDash** button and each of the nine dishes on the menu board call `orderOnDoorDash()` in `script.js`. That function opens one store URL in a new tab. There are no per-item DoorDash links.
+The header **Order on DoorDash** button calls `orderOnDoorDash()` in `script.js`. That function opens one store URL in a new tab. There are no per-item DoorDash links. Quantities and the cart stay in the browser.
 
 The URL is a single constant at the top of `script.js`:
 
