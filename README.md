@@ -2,7 +2,7 @@
 
 A one-page menu for Seoul Fresh Market. It shows the counter's food and drinks and sends people to DoorDash to order. There is no cart, no checkout, no accounts, and no server.
 
-The names, prices, and notes match the market's menu board. The board photo is the hero image.
+The names, prices, and notes match the market's menu board. That board is the hero image.
 
 ## DoorDash
 
