@@ -391,17 +391,7 @@ h1 span {
 }
 
 .colophon p {
-  margin: 0.15rem 0;
-}
-
-.colophon-name {
-  color: var(--gold);
-  font-family: var(--serif);
-  font-size: 0.78rem;
-  letter-spacing: 0.16em;
-  line-height: 1.45;
-  text-transform: uppercase;
-  overflow-wrap: break-word;
+  margin: 0;
 }
 
 @media (min-width: 900px) {
