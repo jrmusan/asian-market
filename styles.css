@@ -251,9 +251,11 @@ h1 span {
 }
 
 .hours {
-  width: min(100%, 18.5rem);
+  width: min(100%, 20rem);
   margin: 0.9rem auto 0;
   text-align: left;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
 }
 
 .hours h2 {
@@ -271,13 +273,9 @@ h1 span {
 .hours dl {
   margin: 0;
   display: grid;
-  gap: 0.12rem;
-}
-
-.hours div {
-  display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 0.75rem;
+  grid-template-columns: max-content minmax(0, 1fr);
+  column-gap: 0.85rem;
+  row-gap: 0.12rem;
   align-items: baseline;
 }
 
@@ -287,11 +285,13 @@ h1 span {
   color: var(--cream-dim);
   font-size: 0.95rem;
   line-height: 1.35;
+  white-space: nowrap;
 }
 
 .hours dd {
   color: var(--cream);
   font-variant-numeric: tabular-nums;
+  text-align: right;
 }
 
 .lede {
